@@ -1,0 +1,60 @@
+name: Roast my landing page
+description: Send your landing page. Every week I pick three and post what I'd fix, and how.
+title: 'Roast: '
+labels: ['roast']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sending your page! It takes a minute. Every week I pick three pages and post the roast on Instagram ([@mertdotdesign](https://www.instagram.com/mertdotdesign/)) and LinkedIn, then link it here.
+  - type: input
+    id: url
+    attributes:
+      label: Your landing page
+      description: The live URL, no login needed.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: product
+    attributes:
+      label: What does it do, in one sentence?
+      description: As you'd say it to a friend.
+    validations:
+      required: true
+  - type: input
+    id: audience
+    attributes:
+      label: Who is it for?
+      placeholder: e.g. freelance designers who send invoices
+    validations:
+      required: true
+  - type: input
+    id: action
+    attributes:
+      label: What should a visitor do on the page?
+      placeholder: e.g. start a free trial
+    validations:
+      required: true
+  - type: checkboxes
+    id: focus
+    attributes:
+      label: Anything you'd like me to look at?
+      options:
+        - label: The first five seconds
+        - label: Hierarchy and layout
+        - label: Copy and headlines
+        - label: Trust and pricing
+        - label: Mobile
+  - type: input
+    id: handle
+    attributes:
+      label: Your Instagram or LinkedIn (optional)
+      description: So I can tag you when the roast goes out.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Permission
+      options:
+        - label: I own this page or have permission to share it, and I'm happy for it to be roasted in public on Instagram, LinkedIn and here.
+          required: true
